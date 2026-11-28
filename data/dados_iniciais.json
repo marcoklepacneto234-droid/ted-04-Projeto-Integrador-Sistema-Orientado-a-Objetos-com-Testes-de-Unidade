@@ -1,0 +1,18 @@
+{
+  "config": {
+    "tempo_deslocamento_min": 30,
+    "timeout_sessao_min": 30
+  },
+  "administrador": {
+    "nome": "José Henrique dos Santos Duarte",
+    "email": "admin@jhrefrigeracao.com",
+    "senha_inicial": "admin123"
+  },
+  "tipos_servico": [
+    {"nome": "Instalação", "duracao_padrao": 180},
+    {"nome": "Limpeza", "duracao_padrao": 60},
+    {"nome": "Manutenção", "duracao_padrao": 90},
+    {"nome": "Reparo", "duracao_padrao": 120},
+    {"nome": "Diagnóstico", "duracao_padrao": 45}
+  ]
+}
